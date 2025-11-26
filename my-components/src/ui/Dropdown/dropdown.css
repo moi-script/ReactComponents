@@ -1,0 +1,14 @@
+.ui-dropdown {
+  position: relative;
+}
+
+.ui-dropdown-menu {
+  position: absolute;
+  right: 0;
+  height: 300px;
+  background: rgb(141, 119, 119);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 8px 0;
+  min-width: 150px;
+}
